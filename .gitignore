@@ -1,0 +1,13 @@
+.env
+db/
+config/
+knowledge_source/
+__pycache__/
+osiris/
+legacy/base_db/
+chats/
+logs/
+utils.log
+vector_db_creation.log
+llm_manager.log
+__pycache__
